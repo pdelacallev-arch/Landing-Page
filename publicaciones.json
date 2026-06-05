@@ -1,0 +1,46 @@
+[
+  {
+    "id": "PUB-001",
+    "titulo": "Memoria de Cálculo — Tanque Elevado de Concreto Armado",
+    "categoria": "Estructuras",
+    "categoriaColor": "#E65100",
+    "fecha": "2024-03",
+    "descripcion": "Diseño estructural y verificación sísmica de un tanque elevado de concreto armado. Incluye dimensionamiento de muros, vigas de soporte y análisis dinámico de presiones hidrodinámicas.",
+    "archivoUrl": "./documentos/TANQUE_ELEVADO.pdf",
+    "imagenUrl": "./assets/cards/card-01.png",
+    "tags": ["Tanque Elevado", "Concreto Armado", "Silos", "Cálculo Estructural"]
+  },
+  {
+    "id": "PUB-002",
+    "titulo": "Guía de Implementación: Modelo Modificado de Columna Ancha",
+    "categoria": "Sismo",
+    "categoriaColor": "#BF360C",
+    "fecha": "2023-11",
+    "descripcion": "Formulación teórica y modelado práctico para la degradación de rigidez lateral por corte en muros de mampostería confinada (Zúñiga-Terán 2006) con implementación en OpenSees.",
+    "archivoUrl": "./documentos/guia_columna_ancha_modificada.md",
+    "imagenUrl": "./assets/cards/card-02.png",
+    "tags": ["Mampostería", "Columna Ancha", "OpenSees", "Sismo"]
+  },
+  {
+    "id": "PUB-003",
+    "titulo": "Diseño Estructural de Zapata Conectada (PABC-EJECB)",
+    "categoria": "Estructuras",
+    "categoriaColor": "#006064",
+    "fecha": "2023-08",
+    "descripcion": "Memoria de cálculo y planos detallados para el diseño estructural de una zapata conectada bajo cargas de servicio pesadas. Optimización de vigas de cimentación y control de presiones.",
+    "archivoUrl": "./documentos/ZAPATA_CONECTADA_PABC_EJECB.pdf",
+    "imagenUrl": "./assets/cards/card-03.png",
+    "tags": ["Cimentaciones", "Zapata Conectada", "Concreto Armado", "Diseño Geotécnico"]
+  },
+  {
+    "id": "PUB-004",
+    "titulo": "Diseño de Zapata de Tanque Elevado — Obra IE 344 Inicial",
+    "categoria": "Estructuras",
+    "categoriaColor": "#4A148C",
+    "fecha": "2023-05",
+    "descripcion": "Memoria de cálculo justificativa para la cimentación del Tanque Elevado y Cisterna en Ayacucho. Modelado considerando la interacción suelo-estructura y metrado de cargas operativas.",
+    "archivoUrl": "./documentos/ZAPATA_TANQUE_TACA.html",
+    "imagenUrl": "./assets/cards/card-04.png",
+    "tags": ["Cimentaciones", "Tanque Elevado", "Quarto", "Interacción Suelo-Estructura"]
+  }
+]

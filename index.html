@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRDV — Ingeniería Estructural & Arquitectura</title>
+  <meta name="description"
+    content="Portafolio profesional de Ingeniería Estructural y Arquitectura. Memorias de cálculo, proyectos BIM, análisis sísmico y diseño técnico." />
+  <meta name="author" content="Ing. P. De la calle" />
+  <meta property="og:title" content="Ing. P. De la calle — Portafolio Técnico" />
+  <meta property="og:description" content="Ingeniería Estructural · Construcción · Sismo · Automatización" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="container nav-inner">
+
+      <a href="#hero" class="nav-logo" aria-label="Inicio">
+        <div class="nav-logo-mark" aria-hidden="true"></div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-title">Paolo De la calle</span>
+          <span class="nav-logo-sub mono">ING. ESTRUCTURAL · CONSTRUCCIÓN</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li>
+          <a href="#hero" class="active" aria-current="page">
+            <span class="nav-index">01</span> Perfil
+          </a>
+        </li>
+        <li>
+          <a href="#libreria">
+            <span class="nav-index">02</span> Librería
+          </a>
+        </li>
+        <li>
+          <a href="#interaccion">
+            <span class="nav-index">03</span> Consultas
+          </a>
+        </li>
+        <li>
+          <a href="#interaccion" class="nav-cta">
+            Contactar →
+          </a>
+        </li>
+      </ul>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false"
+        aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════
+       HERO — PERFIL PROFESIONAL
+  ════════════════════════════════════════════════════════ -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- LEFT: Presentación -->
+        <div class="hero-left">
+          <div class="hero-eyebrow reveal">
+            <div class="hero-eyebrow-line"></div>
+            <span class="hero-eyebrow-text">Portafolio Técnico v2.4</span>
+          </div>
+
+          <h1 class="hero-name reveal reveal-delay-1" id="hero-heading">
+            ∴
+            <span class="hero-name-accent">DE LA CALLE</span>
+          </h1>
+
+          <p class="hero-specialty mono reveal reveal-delay-1">
+            Ingeniería Estructural &amp; Construcción | Vibecoding-IA
+          </p>
+
+          <p class="hero-bio reveal reveal-delay-2">
+            Ingeniero Civil Colegiado con más de <strong>12 años de trayectoria</strong>,
+            altamente especializado en el Análisis y Diseño Estructural de edificaciones
+            residenciales, oficinas y de infraestructura. Maestría en Gestión de la Construcción,
+            con experiencia en la construcción de Instituciones Educativas y docente
+            universitario en las cátedras de Ingeniería Estructural y Sismorresistencia.
+          </p>
+
+          <div class="hero-stats reveal reveal-delay-2" role="list" aria-label="Estadísticas profesionales">
+            <div class="hero-stat" role="listitem">
+              <span class="hero-stat-value mono" id="stat-years">12</span>
+              <span class="hero-stat-label">Años exp.</span>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <span class="hero-stat-value mono">DISEÑO</span>
+              <span class="hero-stat-label">Estructural</span>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <span class="hero-stat-value mono">ANÁLISIS</span>
+              <span class="hero-stat-label">No lineal</span>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <span class="hero-stat-value mono">DESEMPEÑO</span>
+              <span class="hero-stat-label">Sismico</span>
+            </div>
+          </div>
+
+          <div class="hero-badges reveal reveal-delay-3" role="list" aria-label="Especialidades">
+            <span class="badge badge-estructuras" role="listitem">Estructuras</span>
+            <span class="badge badge-sismo" role="listitem">Sismo</span>
+            <span class="badge badge-bim" role="listitem">BIM / Revit</span>
+            <span class="badge badge-diseno" role="listitem">Diseño Arq.</span>
+            <span class="badge badge-instalaciones" role="listitem">Instalaciones</span>
+            <span class="badge badge-normativa" role="listitem">RNE / ACI</span>
+          </div>
+
+          <div class="hero-actions reveal reveal-delay-4">
+            <a href="#libreria" class="btn-primary" id="btn-ver-libreria">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+              Ver Librería Técnica
+            </a>
+            <a href="#interaccion" class="btn-secondary" id="btn-consultar">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+              Consulta Técnica
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT: CAD Photo Frame -->
+        <div class="hero-photo-wrapper reveal reveal-delay-2">
+          <div class="hero-photo-container" id="hero-photo-container">
+
+            <!-- Dimension line horizontal (top) -->
+            <div class="cad-dim-h" aria-hidden="true">
+              <div style="height:6px;width:1px;background:var(--cad);opacity:.5;margin-right:-1px"></div>
+              <span class="mono">360.00 mm</span>
+              <div style="height:6px;width:1px;background:var(--cad);opacity:.5;margin-left:-1px"></div>
+            </div>
+
+            <!-- Dimension line vertical (right) -->
+            <div class="cad-dim-v" aria-hidden="true">
+              <div style="width:6px;height:1px;background:var(--cad);opacity:.5;margin-bottom:-1px"></div>
+              <span class="mono">420.00 mm</span>
+              <div style="width:6px;height:1px;background:var(--cad);opacity:.5;margin-top:-1px"></div>
+            </div>
+
+            <!-- Photo frame -->
+            <div class="hero-photo-frame">
+              <img src="./assets/profile.png" alt="Foto de perfil profesional — Alejandro Ramos" class="hero-photo-img"
+                id="hero-photo"
+                onerror="this.style.display='none';document.getElementById('profile-placeholder').style.display='flex';" />
+              <div class="hero-photo-placeholder" id="profile-placeholder" style="display:none;">
+                <svg width="120" height="120" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                  <circle cx="60" cy="45" r="22" stroke="var(--border-strong)" stroke-width="1.5"
+                    stroke-dasharray="4 2" />
+                  <path d="M20 100 Q20 75 60 75 Q100 75 100 100" stroke="var(--border-strong)" stroke-width="1.5"
+                    stroke-dasharray="4 2" fill="none" />
+                  <!-- crosshair -->
+                  <line x1="60" y1="8" x2="60" y2="20" stroke="var(--cad)" stroke-width="1" opacity=".4" />
+                  <line x1="60" y1="100" x2="60" y2="112" stroke="var(--cad)" stroke-width="1" opacity=".4" />
+                  <line x1="8" y1="60" x2="20" y2="60" stroke="var(--cad)" stroke-width="1" opacity=".4" />
+                  <line x1="100" y1="60" x2="112" y2="60" stroke="var(--cad)" stroke-width="1" opacity=".4" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- CAD Corner marks -->
+            <div class="cad-corner tl" aria-hidden="true"></div>
+            <div class="cad-corner tr" aria-hidden="true"></div>
+            <div class="cad-corner bl" aria-hidden="true"></div>
+            <div class="cad-corner br" aria-hidden="true"></div>
+
+            <!-- Center tick marks -->
+            <div class="cad-tick h center-h" aria-hidden="true"></div>
+            <div class="cad-tick h center-hr" aria-hidden="true"></div>
+            <div class="cad-tick v center-v" aria-hidden="true"></div>
+            <div class="cad-tick v center-vb" aria-hidden="true"></div>
+
+            <!-- Coordinate readout -->
+            <div class="cad-readout" id="cad-readout" aria-hidden="true">
+              <div class="cad-readout-line">X: <span id="coord-x">0.00</span></div>
+              <div class="cad-readout-line">Y: <span id="coord-y">0.00</span></div>
+            </div>
+
+            <!-- Bottom label -->
+            <div class="cad-coords" aria-label="Identificador de perfil">
+              <span class="cad-coords-label">PERFIL_PROFESIONAL.dxf</span>
+              <span class="cad-coords-id mono">[ID-001] · REV.B</span>
+            </div>
+
+          </div>
+        </div>
+        <!-- /hero-photo-wrapper -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       LIBRERÍA TÉCNICA — CAROUSEL
+  ════════════════════════════════════════════════════════ -->
+  <section id="libreria" aria-labelledby="libreria-heading">
+    <div class="container">
+
+      <div class="libreria-header">
+        <div class="section-label reveal">
+          <span class="section-label-index mono">02</span>
+          <div class="section-label-line"></div>
+          <span class="section-label-text">BIBLIOTECA_TECNICA.dir</span>
+        </div>
+        <h2 class="section-title reveal reveal-delay-1" id="libreria-heading">
+          Librería de Publicaciones
+          <br><span style="color:var(--cad);font-weight:400;">Técnicas &amp; Proyectos</span>
+        </h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+          Memorias de cálculo, proyectos arquitectónicos, análisis sísmicos y artículos técnicos.
+          Selecciona una ficha para ver el detalle completo o descargar el documento.
+        </p>
+      </div>
+
+      <div class="carousel-outer reveal reveal-delay-2" id="carousel-outer"
+        aria-label="Carrusel de publicaciones técnicas">
+        <div class="carousel-viewport" id="carousel-viewport">
+          <div class="carousel-track" id="carousel-track" role="list">
+            <!-- Cards rendered dynamically by app.js -->
+            <div class="carousel-loading"
+              style="padding:40px;font-family:var(--font-mono);font-size:.8rem;color:var(--text-muted);">
+              Cargando publicaciones<span id="loading-dots"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-controls" role="group" aria-label="Controles del carrusel">
+          <button class="carousel-btn" id="carousel-prev" aria-label="Publicación anterior" disabled>
+            <!-- CAD Arrow Left -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <line x1="20" y1="12" x2="4" y2="12" />
+              <polyline points="10 18 4 12 10 6" />
+            </svg>
+          </button>
+
+          <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Indicadores de publicación"></div>
+
+          <button class="carousel-btn" id="carousel-next" aria-label="Siguiente publicación">
+            <!-- CAD Arrow Right -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <polyline points="14 6 20 12 14 18" />
+            </svg>
+          </button>
+        </div>
+
+        <p class="carousel-counter mono" id="carousel-counter" aria-live="polite">
+          01 / 06
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       MÓDULO DE INTERACCIÓN
+  ════════════════════════════════════════════════════════ -->
+  <section id="interaccion" class="section-gap" aria-labelledby="interaccion-heading">
+    <div class="container">
+
+      <div class="section-label reveal">
+        <span class="section-label-index mono">03</span>
+        <div class="section-label-line"></div>
+        <span class="section-label-text">MODULO_INTERACCION.exe</span>
+      </div>
+      <h2 class="section-title reveal reveal-delay-1" id="interaccion-heading">
+        Consultas &amp; <span style="color:var(--accent);">Carga de Archivos</span>
+      </h2>
+      <p class="section-subtitle reveal reveal-delay-2">
+        Envía tu consulta técnica o adjunta planos, esquemas y capturas para revisión.
+        Respuesta típica en menos de 48 horas hábiles.
+      </p>
+
+      <div class="interaccion-grid">
+
+        <!-- PANEL 1: Formulario de consultas -->
+        <div class="panel-tecnico reveal reveal-delay-1" id="panel-consultas">
+          <div class="panel-title-bar">
+            <div class="panel-title-dot"></div>
+            <span class="panel-title">CONSULTA_TECNICA.txt</span>
+            <span class="panel-id mono">[FORM-A]</span>
+          </div>
+
+          <form id="consulta-form" novalidate aria-label="Formulario de consulta técnica">
+            <!-- Hidden Formspree fields -->
+            <input type="hidden" name="_subject" value="Nueva consulta técnica — Landing Page" />
+            <input type="hidden" name="_replyto" id="form-reply" />
+
+            <div class="form-row">
+              <label class="form-label" for="form-nombre">// IDENTIFICACIÓN DEL SOLICITANTE</label>
+              <input type="text" id="form-nombre" name="nombre" class="form-input" placeholder="Nombre completo"
+                required autocomplete="name" />
+            </div>
+
+            <div class="form-row">
+              <label class="form-label" for="form-email">// EMAIL DE CONTACTO</label>
+              <input type="email" id="form-email" name="email" class="form-input" placeholder="correo@ejemplo.com"
+                required autocomplete="email" />
+            </div>
+
+            <div class="form-row">
+              <label class="form-label" for="form-tipo">// TIPO DE CONSULTA</label>
+              <div class="form-select-wrap">
+                <select id="form-tipo" name="tipo_consulta" class="form-select" required>
+                  <option value="" disabled selected>Seleccionar categoría…</option>
+                  <option value="estructural">Análisis Estructural</option>
+                  <option value="sismico">Análisis Sísmico / E.030</option>
+                  <option value="bim">Modelado BIM / Revit</option>
+                  <option value="arquitectonico">Proyecto Arquitectónico</option>
+                  <option value="instalaciones">Instalaciones</option>
+                  <option value="normativa">Normativa / RNE</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label class="form-label" for="form-consulta">// DESCRIPCIÓN TÉCNICA</label>
+              <textarea id="form-consulta" name="consulta" class="form-textarea"
+                placeholder="// Describe tu consulta o requerimiento técnico aquí…&#10;// Incluye: tipo de estructura, normativa aplicable, alcance."
+                required rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit" id="btn-submit">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              ENVIAR CONSULTA →
+            </button>
+
+            <div class="form-status" id="form-status" role="alert" aria-live="assertive"></div>
+          </form>
+        </div>
+
+        <!-- PANEL 2: Dropzone -->
+        <div class="panel-tecnico reveal reveal-delay-2" id="panel-dropzone">
+          <div class="panel-title-bar">
+            <div class="panel-title-dot" style="background:var(--cad);"></div>
+            <span class="panel-title">CARGA_ARCHIVOS.dropzone</span>
+            <span class="panel-id mono">[FORM-B]</span>
+          </div>
+
+          <div class="dropzone" id="dropzone" role="button" tabindex="0"
+            aria-label="Zona de arrastre para subir archivos de planos o imágenes técnicas">
+            <input type="file" id="file-input" class="dropzone-input" multiple accept="image/*,.pdf,.dwg,.dxf,.rvt"
+              aria-hidden="true" tabindex="-1" />
+
+            <!-- Upload icon SVG (Blueprint style) -->
+            <svg class="dropzone-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.5"
+              aria-hidden="true">
+              <!-- Outer dashed rect (blueprint aesthetic) -->
+              <rect x="4" y="4" width="44" height="44" rx="2" stroke-dasharray="6 3" opacity=".3" />
+              <!-- Arrow up -->
+              <line x1="26" y1="34" x2="26" y2="16" />
+              <polyline points="19 23 26 16 33 23" />
+              <!-- Base line -->
+              <line x1="16" y1="38" x2="36" y2="38" stroke-linecap="round" />
+              <!-- Corner tick marks -->
+              <line x1="4" y1="4" x2="10" y2="4" stroke-width="2" />
+              <line x1="4" y1="4" x2="4" y2="10" stroke-width="2" />
+              <line x1="48" y1="4" x2="42" y2="4" stroke-width="2" />
+              <line x1="48" y1="4" x2="48" y2="10" stroke-width="2" />
+              <line x1="4" y1="48" x2="10" y2="48" stroke-width="2" />
+              <line x1="4" y1="48" x2="4" y2="42" stroke-width="2" />
+              <line x1="48" y1="48" x2="42" y2="48" stroke-width="2" />
+              <line x1="48" y1="48" x2="48" y2="42" stroke-width="2" />
+            </svg>
+
+            <span class="dropzone-title">Arrastre archivos aquí</span>
+            <span class="dropzone-sub">— o haga clic para seleccionar —</span>
+
+            <div class="dropzone-types" aria-label="Tipos de archivo aceptados">
+              <span class="dropzone-type">IMG</span>
+              <span class="dropzone-type">PDF</span>
+              <span class="dropzone-type">DWG</span>
+              <span class="dropzone-type">DXF</span>
+              <span class="dropzone-type">RVT</span>
+            </div>
+          </div>
+
+          <!-- File list -->
+          <div class="file-list" id="file-list" role="list" aria-label="Archivos cargados" aria-live="polite"></div>
+
+          <!-- Nota técnica -->
+          <p
+            style="margin-top:20px;font-family:var(--font-mono);font-size:.68rem;color:var(--text-muted);line-height:1.6;">
+            // MAX_FILE_SIZE: 10 MB por archivo<br />
+            // FORMATOS_ACEPTADOS: JPEG, PNG, PDF, DWG, DXF, RVT<br />
+            // Los archivos se adjuntan automáticamente a tu consulta técnica.
+          </p>
+        </div>
+
+      </div><!-- /interaccion-grid -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-title">Paolo R. De la calle V.</p>
+          <p class="footer-brand-sub mono">
+            ING. CIVIL · ESTRUCTURAS · CONSTRUCCIÓN · RNE / E.030 / E.060
+          </p>
+        </div>
+        <nav aria-label="Links del footer">
+          <ul class="footer-links" role="list">
+            <li><a href="#hero">Perfil</a></li>
+            <li><a href="#libreria">Librería</a></li>
+            <li><a href="#interaccion">Consultas</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy mono">
+          © <span id="footer-year"></span> DE LA CA SA — Todos los derechos reservados.
+        </p>
+        <p class="footer-coords mono" id="footer-coords" aria-hidden="true">
+          LAT: -12.046374° · LNG: -77.042793° · UTC-5
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════════
+       MODAL — FICHA TÉCNICA
+  ════════════════════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box" id="modal-box">
+
+      <!-- Title bar estilo editor de código -->
+      <div class="modal-titlebar">
+        <div class="modal-titlebar-dots" aria-hidden="true">
+          <div class="modal-titlebar-dot"></div>
+          <div class="modal-titlebar-dot"></div>
+          <div class="modal-titlebar-dot"></div>
+        </div>
+        <span class="modal-titlebar-name" id="modal-titlebar-name">FICHA_TECNICA.pdf</span>
+        <button class="modal-close" id="modal-close" aria-label="Cerrar ficha">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Image -->
+      <div class="modal-image" id="modal-image">
+        <!-- injected by JS -->
+        <div class="modal-image-corner tl" aria-hidden="true"></div>
+        <div class="modal-image-corner tr" aria-hidden="true"></div>
+        <div class="modal-image-corner bl" aria-hidden="true"></div>
+        <div class="modal-image-corner br" aria-hidden="true"></div>
+      </div>
+
+      <!-- Body -->
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <span class="modal-cat" id="modal-cat"></span>
+          <span class="modal-date" id="modal-date"></span>
+          <span class="modal-id" id="modal-id"></span>
+        </div>
+
+        <h2 class="modal-title" id="modal-title"></h2>
+
+        <div class="modal-divider" aria-hidden="true"></div>
+
+        <p class="modal-section-label">// DESCRIPCIÓN TÉCNICA</p>
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <p class="modal-section-label">// PALABRAS CLAVE</p>
+        <div class="modal-tags" id="modal-tags"></div>
+
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
