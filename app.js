@@ -243,7 +243,7 @@ $('#footer-year').textContent = new Date().getFullYear();
   /* Fetch and render */
   async function load() {
     try {
-      const res = await fetch(JSON_PATH);
+      const res = await fetch(`${JSON_PATH}?_=${Date.now()}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       publicaciones = (await res.json()).reverse();
 
