@@ -94,5 +94,22 @@
       "Pernos de Anclaje",
       "Cartelas"
     ]
+  },
+  {
+    "id": "PUB-007",
+    "titulo": "Curso Pushover — Pórticos de Concreto Armado en Python",
+    "categoria": "Sismo",
+    "categoriaColor": "#BF360C",
+    "fecha": "2026-08",
+    "descripcion": "Curso de análisis estático no lineal (pushover) de pórticos de concreto armado programado en Python (NumPy, SciPy, Matplotlib). Cubre curvas de Mander, diagramas momento-curvatura, rótulas plásticas, curva de capacidad y punto de desempeño espectral según ASCE 41 y ATC-40.",
+    "archivoUrl": "./documentos/doc-07-pushover.pdf",
+    "imagenUrl": "./assets/cards/card-07-pushover.png",
+    "tags": [
+      "Pushover",
+      "Análisis No Lineal",
+      "ASCE 41",
+      "Curva de Capacidad",
+      "Python"
+    ]
   }
 ]
