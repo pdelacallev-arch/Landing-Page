@@ -245,7 +245,7 @@ $('#footer-year').textContent = new Date().getFullYear();
     try {
       const res = await fetch(JSON_PATH);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      publicaciones = await res.json();
+      publicaciones = (await res.json()).reverse();
 
       track.innerHTML = publicaciones.map(buildCard).join('');
 
