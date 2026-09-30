@@ -111,5 +111,22 @@
       "Curva de Capacidad",
       "Python"
     ]
+  },
+  {
+    "id": "PUB-008",
+    "titulo": "Modelamiento Constitutivo — Concreto y Acero de Refuerzo",
+    "categoria": "Sismo",
+    "categoriaColor": "#BF360C",
+    "fecha": "2026-08",
+    "descripcion": "Sesión 2 del curso de análisis pushover en Python: modelos constitutivos del concreto según Mander et al. (1988) con la ecuación de Popovics (confinado y no confinado) y del acero de refuerzo G60, base del análisis momento-curvatura y de la formación de rótulas plásticas.",
+    "archivoUrl": "./documentos/doc-08-modelamiento-constitutivo-del-concreto-y-acero.pdf",
+    "imagenUrl": "./assets/cards/card-08-modelamiento-constitutivo-del-concreto-y-acero.png",
+    "tags": [
+      "Modelo Constitutivo",
+      "Mander",
+      "Pushover",
+      "Python",
+      "ACI 318"
+    ]
   }
 ]
